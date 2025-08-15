@@ -1,0 +1,2 @@
+<img width="1866" height="823" alt="image" src="https://github.com/user-attachments/assets/2dfa36df-928d-40eb-b330-11fbedafdf92" />
+This project, BloodLink, is a web-based platform designed to connect blood donors with recipients in need. It includes features such as donor registration, login, and profile management, as well as an admin panel for managing donors, requests, and administrators. The platform aims to streamline the process of finding and contacting voluntary blood donors, ensuring timely assistance and saving lives.
